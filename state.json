@@ -1,0 +1,32 @@
+{
+ "seen": {
+  "invima-prensa:687": "2026-11-23T22:18:58Z",
+  "invima-prensa:686": "2026-11-23T22:18:58Z",
+  "invima-prensa:681": "2026-11-23T22:18:58Z",
+  "invima-prensa:680": "2026-11-23T22:18:58Z",
+  "invima-prensa:677": "2026-11-23T22:18:58Z",
+  "invima-prensa:641": "2026-11-23T22:18:58Z",
+  "invima-prensa:606": "2026-11-23T22:18:58Z",
+  "invima-prensa:640": "2026-11-23T22:18:58Z",
+  "invima-prensa:639": "2026-11-23T22:18:58Z",
+  "invima-prensa:633": "2026-11-23T22:18:58Z",
+  "invima-prensa:630": "2026-11-23T22:18:58Z",
+  "invima-prensa:627": "2026-11-23T22:18:58Z",
+  "invima-prensa:623": "2026-11-23T22:18:58Z",
+  "invima-prensa:622": "2026-11-23T22:18:58Z",
+  "invima-prensa:621": "2026-11-23T22:18:58Z",
+  "invima-com:ov-co-biblioteca-comunicado-manejo-disposicion-decomisos-alimentos-bebidas-99836": "2026-11-23T22:18:58Z",
+  "invima-com:-gov-co-biblioteca-lineamiento-tamano-sellos-frontales-envases-cilindricos-99838": "2026-11-23T22:18:58Z"
+ },
+ "runs": [
+  {
+   "at": "2026-11-23T22:18:58Z",
+   "found": 17,
+   "new": 17,
+   "relevant": 3,
+   "errors": {
+    "invima_normograma_novedades": "No se pudo descargar https://normograma.invima.gov.co/compilacion/docs/novedades.html: HTTP Error 404: Not Found"
+   }
+  }
+ ]
+}
