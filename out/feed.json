@@ -1,5 +1,71 @@
 [
  {
+  "date": "2026-11-30",
+  "intro": "",
+  "items": [
+   {
+    "id": "invima-prensa:701",
+    "source": "INVIMA · Sala de prensa",
+    "title": "El Invima implementa ajustes en su Oficina Virtual para validar los trámites antes de habilitar el pago",
+    "url": "https://www.invima.gov.co/blog/sala-de-prensa-13/el-invima-implementa-ajustes-en-su-oficina-virtual-para-validar-los-tramites-antes-de-habilitar-el-pago-701",
+    "date": "2026-11-28",
+    "summary": "A partir del 30 de noviembre de 2026, los usuarios podrán pagar sus trámites una vez que la Oficina de Atención al Ciudadano haga una revisión de los requisitos y del código tarifario. Bogotá, 28 de n...",
+    "tags": [
+     "tarifas y trámites"
+    ],
+    "norms": [],
+    "score": 6
+   }
+  ],
+  "noise": [
+   {
+    "id": "invima-prensa:694",
+    "source": "INVIMA · Sala de prensa",
+    "title": "El Invima advierte riesgos sanitarios por uso de jeringas y otros objetos en la preparación, expendio y consumo de cócteles",
+    "url": "https://www.invima.gov.co/blog/sala-de-prensa-13/el-invima-advierte-riesgos-sanitarios-por-uso-de-jeringas-y-otros-objetos-en-la-preparacion-expendio-y-consumo-de-cocteles-694",
+    "date": "2026-11-25",
+    "summary": "La entidad informa sobre prácticas no permitidas relacionadas con el uso de jeringas (dispositivos médicos) y otros objetos, en establecimientos comerciales dedicados a la preparación, expendio y cons...",
+    "tags": [
+     "dispositivos médicos"
+    ],
+    "norms": [
+     "dec-4725"
+    ],
+    "score": 2
+   },
+   {
+    "id": "invima-prensa:691",
+    "source": "INVIMA · Sala de prensa",
+    "title": "El Invima rechaza categóricamente atentado terrorista en Villavicencio y expresa su solidaridad con los afectados",
+    "url": "https://www.invima.gov.co/blog/sala-de-prensa-13/el-invima-rechaza-categoricamente-atentado-terrorista-en-villavicencio-y-expresa-su-solidaridad-con-los-afectados-691",
+    "date": "2026-11-24",
+    "summary": "Bogotá, 24 de noviembre de 2026 . El Instituto Nacional de Vigilancia de Medicamentos y Alimentos (Invima) rechaza categóricamente el atentado terrorista ocurrido en Villavicencio, que afectó las inst...",
+    "tags": [
+     "medicamentos",
+     "alimentos"
+    ],
+    "norms": [
+     "dec-677"
+    ],
+    "score": 2
+   },
+   {
+    "id": "invima-prensa:690",
+    "source": "INVIMA · Sala de prensa",
+    "title": "El Invima hace un llamado a actuar responsablemente frente a la resistencia antimicrobiana: el uso adecuado de antibióticos es clave para proteger la salud pública",
+    "url": "https://www.invima.gov.co/blog/sala-de-prensa-13/el-invima-hace-un-llamado-a-actuar-responsablemente-frente-a-la-resistencia-antimicrobiana-el-uso-adecuado-de-antibioticos-es-clave-para-proteger-la-salud-publica-690",
+    "date": "2026-11-23",
+    "summary": "Bogotá D. C., 23 de noviembre de 2026 . El uso inadecuado y excesivo de los antibióticos representa una creciente amenaza para la salud pública, ya que favorece la aparición y propagación de bacterias...",
+    "tags": [],
+    "norms": [],
+    "score": 0
+   }
+  ],
+  "errors": {
+   "invima_normograma_novedades": "No se pudo descargar https://normograma.invima.gov.co/compilacion/docs/novedades.html: HTTP Error 404: Not Found"
+  }
+ },
+ {
   "date": "2026-11-23",
   "intro": "",
   "items": [
