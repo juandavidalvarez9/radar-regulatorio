@@ -1,5 +1,42 @@
 [
  {
+  "date": "2026-12-08",
+  "intro": "",
+  "items": [
+   {
+    "id": "invima-prensa:706",
+    "source": "INVIMA · Sala de prensa",
+    "title": "Chile restablece las importaciones de carne bovina colombiana",
+    "url": "https://www.invima.gov.co/blog/sala-de-prensa-13/chile-restablece-las-importaciones-de-carne-bovina-colombiana-706",
+    "date": "2026-12-05",
+    "summary": "La decisión obedece al levantamiento de la suspensión a las importaciones de carne bovina colombiana por parte del Servicio Agrícola y Ganadero (SAG) de Chile. La autoridad de Chile otorgó una prórrog...",
+    "tags": [
+     "comunidad andina"
+    ],
+    "norms": [],
+    "score": 4
+   }
+  ],
+  "noise": [
+   {
+    "id": "invima-prensa:704",
+    "source": "INVIMA · Sala de prensa",
+    "title": "El Invima alerta sobre la venta por internet de NICOTINE DETOX, un producto sin registro sanitario",
+    "url": "https://www.invima.gov.co/blog/sala-de-prensa-13/el-invima-alerta-sobre-la-venta-por-internet-de-nicotine-detox-un-producto-sin-registro-sanitario-704",
+    "date": "2026-12-02",
+    "summary": "La entidad recomienda no adquirir ni consumir estas cápsulas, cuya composición real y condiciones de fabricación se desconocen. Bogotá, 02 de diciembre de 2026. El Instituto Nacional de Vigilancia de ...",
+    "tags": [
+     "medicamentos"
+    ],
+    "norms": [],
+    "score": 1
+   }
+  ],
+  "errors": {
+   "invima_normograma_novedades": "No se pudo descargar https://normograma.invima.gov.co/compilacion/docs/novedades.html: HTTP Error 404: Not Found"
+  }
+ },
+ {
   "date": "2026-11-30",
   "intro": "",
   "items": [
