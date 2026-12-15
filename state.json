@@ -22,7 +22,10 @@
   "invima-prensa:691": "2026-11-30T23:48:53Z",
   "invima-prensa:690": "2026-11-30T23:48:53Z",
   "invima-prensa:706": "2026-12-08T00:10:31Z",
-  "invima-prensa:704": "2026-12-08T00:10:31Z"
+  "invima-prensa:704": "2026-12-08T00:10:31Z",
+  "invima-prensa:709": "2026-12-15T08:07:09Z",
+  "invima-prensa:708": "2026-12-15T08:07:09Z",
+  "invima-prensa:707": "2026-12-15T08:07:09Z"
  },
  "runs": [
   {
@@ -47,6 +50,15 @@
    "at": "2026-12-08T00:10:31Z",
    "found": 17,
    "new": 2,
+   "relevant": 1,
+   "errors": {
+    "invima_normograma_novedades": "No se pudo descargar https://normograma.invima.gov.co/compilacion/docs/novedades.html: HTTP Error 404: Not Found"
+   }
+  },
+  {
+   "at": "2026-12-15T08:07:09Z",
+   "found": 17,
+   "new": 3,
    "relevant": 1,
    "errors": {
     "invima_normograma_novedades": "No se pudo descargar https://normograma.invima.gov.co/compilacion/docs/novedades.html: HTTP Error 404: Not Found"

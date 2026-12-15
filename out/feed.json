@@ -1,5 +1,59 @@
 [
  {
+  "date": "2026-12-15",
+  "intro": "",
+  "items": [
+   {
+    "id": "invima-prensa:708",
+    "source": "INVIMA · Sala de prensa",
+    "title": "El Invima informa sobre el retiro de productos de higiene oral por contaminación cruzada con hormonas en Estados Unidos",
+    "url": "https://www.invima.gov.co/blog/sala-de-prensa-13/el-invima-informa-sobre-el-retiro-de-productos-de-higiene-oral-por-contaminacion-cruzada-con-hormonas-en-estados-unidos-708",
+    "date": "2026-12-10",
+    "summary": "Los productos objeto del retiro no se comercializan en Colombia con autorización sanitaria. Bogotá, 10 de diciembre de 2026. El Instituto Nacional de Vigilancia de Medicamentos y Alimentos (Invima) re...",
+    "tags": [
+     "medicamentos",
+     "alimentos"
+    ],
+    "norms": [
+     "dec-677"
+    ],
+    "score": 3
+   }
+  ],
+  "noise": [
+   {
+    "id": "invima-prensa:709",
+    "source": "INVIMA · Sala de prensa",
+    "title": "El Invima fortalece su posicionamiento internacional y avanza en la agenda de cooperación regulatoria de las Américas",
+    "url": "https://www.invima.gov.co/blog/sala-de-prensa-13/el-invima-fortalece-su-posicionamiento-internacional-y-avanza-en-la-agenda-de-cooperacion-regulatoria-de-las-americas-709",
+    "date": "2026-12-14",
+    "summary": "Anterior Siguiente Durante el encuentro se avanzó en la definición de la agenda regional 2027-2028 y en los procesos de transición hacia el reconocimiento internacional de las autoridades sanitarias p...",
+    "tags": [],
+    "norms": [],
+    "score": -3
+   },
+   {
+    "id": "invima-prensa:707",
+    "source": "INVIMA · Sala de prensa",
+    "title": "El Invima abre convocatoria para autorizar laboratorios que realicen análisis de residuos de contaminantes químicos en tejidos de origen animal",
+    "url": "https://www.invima.gov.co/blog/sala-de-prensa-13/el-invima-abre-convocatoria-para-autorizar-laboratorios-que-realicen-analisis-de-residuos-de-contaminantes-quimicos-en-tejidos-de-origen-animal-707",
+    "date": "2026-12-09",
+    "summary": "Convocatoria Análisis de alimentos de origen animal - 2027 Bogotá D. C., 9 de diciembre de 2026 . El Instituto Nacional de Vigilancia de Medicamentos y Alimentos - Invima, a través de la Dirección de ...",
+    "tags": [
+     "medicamentos",
+     "alimentos"
+    ],
+    "norms": [
+     "dec-677"
+    ],
+    "score": -1
+   }
+  ],
+  "errors": {
+   "invima_normograma_novedades": "No se pudo descargar https://normograma.invima.gov.co/compilacion/docs/novedades.html: HTTP Error 404: Not Found"
+  }
+ },
+ {
   "date": "2026-12-08",
   "intro": "",
   "items": [
