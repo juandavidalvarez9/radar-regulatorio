@@ -1,5 +1,31 @@
 [
  {
+  "date": "2026-12-21",
+  "intro": "",
+  "items": [],
+  "noise": [
+   {
+    "id": "invima-prensa:710",
+    "source": "INVIMA · Sala de prensa",
+    "title": "El Invima refuerza las recomendaciones sanitarias para prevenir riesgos asociados al consumo de alimentos y bebidas durante la temporada de Navidad y fin de año",
+    "url": "https://www.invima.gov.co/blog/sala-de-prensa-13/el-invima-refuerza-las-recomendaciones-sanitarias-para-prevenir-riesgos-asociados-al-consumo-de-alimentos-y-bebidas-durante-la-temporada-de-navidad-y-fin-de-ano-710",
+    "date": "2026-12-16",
+    "summary": "Bogotá, D. C., 16 de diciembre de 2026. El Instituto Nacional de Vigilancia de Medicamentos y Alimentos, Invima, como entidad comprometida con la salud y la protección de los colombianos, hace un llam...",
+    "tags": [
+     "medicamentos",
+     "alimentos"
+    ],
+    "norms": [
+     "dec-677"
+    ],
+    "score": 2
+   }
+  ],
+  "errors": {
+   "invima_normograma_novedades": "No se pudo descargar https://normograma.invima.gov.co/compilacion/docs/novedades.html: HTTP Error 404: Not Found"
+  }
+ },
+ {
   "date": "2026-12-15",
   "intro": "",
   "items": [
