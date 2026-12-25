@@ -2,11 +2,8 @@
 
 Boletín semanal automático de novedades sanitarias (INVIMA, MinSalud, Comunidad Andina) para
 gerentes de regulatorio y calidad de cosméticos, medicamentos, dispositivos, suplementos,
-alimentos e higiene doméstica. Sirve como:
-
-- **Producto propio** (suscripción mensual o gratuito como imán de leads para el Kit NSO y el Gestor).
-- **Alimentador del Gestor de Brechas**: cada novedad indica qué norma de la biblioteca (`dec-833`, `rta-2310`, …) podría requerir revisión.
-- **Contenido semanal para LinkedIn** (el Markdown se pega tal cual).
+alimentos e higiene doméstica. Cada novedad indica su sector y qué norma (`dec-833`, `rta-2310`, …)
+podría requerir revisión.
 
 Sin dependencias: Python 3.10+ y la biblioteca estándar. Opcionalmente usa la API de Anthropic para redactar
 los resúmenes «qué cambia y qué debo hacer».
@@ -45,9 +42,9 @@ python send.py out/boletin-2026-10-26.md  # imprime el HTML del correo
 ```
 
 Salidas en `out/`:
-- `boletin-AAAA-MM-DD.md` → pégalo en Kit/MailerLite/LinkedIn o envíalo con `send.py`.
+- `boletin-AAAA-MM-DD.md` → la edición de la semana; se puede enviar con `send.py`.
 - `index.html` → archivo público con todas las ediciones (publicable en GitHub Pages, Netlify o como artefacto).
-- `feed.json` → últimas 52 ediciones; el Gestor de Brechas puede leerlo para mostrar «novedades que afectan tus normas».
+- `feed.json` → últimas 52 ediciones, para que otra aplicación pueda leerlas.
 
 `examples/` tiene un boletín generado con datos de prueba (titulares ficticios de los fixtures); no se publica.
 
@@ -57,7 +54,7 @@ defecto `claude-sonnet-5-5` (`RADAR_MODEL` para cambiarlo). Costo aproximado: ce
 
 ## Programación semanal (GitHub Actions)
 
-1. Crea un repositorio privado y sube esta carpeta.
+1. Haz un fork de este repositorio, o crea uno tuyo con esta carpeta.
 2. **Settings → Secrets and variables → Actions**:
    - Secrets: `ANTHROPIC_API_KEY` (opcional), y uno de `RESEND_API_KEY` / `KIT_API_KEY` / `MAILERLITE_API_KEY`.
    - Variables: `RADAR_DELIVERY` (`resend` | `kit` | `mailerlite`), `RADAR_FROM`, `RADAR_TO` (para Resend), `MAILERLITE_GROUP_ID`.
@@ -71,15 +68,10 @@ temprano, lo lees en 5 minutos, ajustas lo que haga falta y lo envías a los sus
 
 Alternativa sin GitHub: un cron en cualquier servidor (`0 6 * * 1 cd /ruta && python -m radar run && python send.py "$(ls -t out/*.md | head -1)" --to resend`).
 
-## Modelo de negocio sugerido
-
-- **Gratis**: boletín semanal por correo (captura de leads para el Kit NSO y el Gestor).
-- **Pro (USD 19/mes o incluido en Gestor Starter/Pro)**: resúmenes con «qué hacer», alertas por sector el mismo día,
-  acceso al archivo completo y al feed JSON dentro del Gestor.
-- **Consultoría**: cada novedad relevante es un gancho para ofrecer la actualización de la evaluación de brechas.
-
 ## Límites conocidos
 
+- El Normograma del INVIMA no ha respondido en ninguna de las ediciones publicadas hasta el 21 de diciembre de 2026.
+  Mientras siga así, las normas nuevas de esa fuente no aparecen en el boletín.
 - Los sitios oficiales cambian de estructura sin aviso; los parsers son tolerantes pero conviene mirar
   `python -m radar sources` si un lunes el boletín llega vacío.
 - Las gacetas de la CAN son PDF: el radar avisa que hay gaceta nueva, pero no lee su contenido (la IA solo resume
