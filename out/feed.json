@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-28",
+  "intro": "",
+  "items": [],
+  "noise": [
+   {
+    "id": "invima-prensa:713",
+    "source": "INVIMA · Sala de prensa",
+    "title": "El Invima otorgó autorización sanitaria a la Planta de Beneficio Animal de Palestina, Caldas, tras 7 años inactiva",
+    "url": "https://www.invima.gov.co/blog/sala-de-prensa-13/el-invima-otorgo-autorizacion-sanitaria-a-la-planta-de-beneficio-animal-de-palestina-caldas-tras-7-anos-inactiva-713",
+    "date": "2026-12-23",
+    "summary": "Con el otorgamiento de la autorización sanitaria a la Planta de Beneficio Animal de Palestina, el Invima contribuye a la reactivación productiva del municipio y a la seguridad alimentaria de sus habit...",
+    "tags": [],
+    "norms": [],
+    "score": 0
+   }
+  ],
+  "errors": {
+   "invima_normograma_novedades": "No se pudo descargar https://normograma.invima.gov.co/compilacion/docs/novedades.html: HTTP Error 404: Not Found"
+  }
+ },
+ {
   "date": "2026-12-21",
   "intro": "",
   "items": [],
